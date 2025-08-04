@@ -1,0 +1,513 @@
+[
+    {
+        "label": "database",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "crud",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "scheduler_agent",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "database",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "emailer",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "database",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "llm_agent",
+        "importPath": "backend",
+        "description": "backend",
+        "isExtraImport": true,
+        "detail": "backend",
+        "documentation": {}
+    },
+    {
+        "label": "ChatInput",
+        "importPath": "backend.models",
+        "description": "backend.models",
+        "isExtraImport": true,
+        "detail": "backend.models",
+        "documentation": {}
+    },
+    {
+        "label": "ChatInput",
+        "importPath": "backend.models",
+        "description": "backend.models",
+        "isExtraImport": true,
+        "detail": "backend.models",
+        "documentation": {}
+    },
+    {
+        "label": "Session",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "sessionmaker",
+        "importPath": "sqlalchemy.orm",
+        "description": "sqlalchemy.orm",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.orm",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "create_engine",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Column",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "String",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "DateTime",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "Integer",
+        "importPath": "sqlalchemy",
+        "description": "sqlalchemy",
+        "isExtraImport": true,
+        "detail": "sqlalchemy",
+        "documentation": {}
+    },
+    {
+        "label": "declarative_base",
+        "importPath": "sqlalchemy.ext.declarative",
+        "description": "sqlalchemy.ext.declarative",
+        "isExtraImport": true,
+        "detail": "sqlalchemy.ext.declarative",
+        "documentation": {}
+    },
+    {
+        "label": "smtplib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "smtplib",
+        "description": "smtplib",
+        "detail": "smtplib",
+        "documentation": {}
+    },
+    {
+        "label": "MIMEText",
+        "importPath": "email.mime.text",
+        "description": "email.mime.text",
+        "isExtraImport": true,
+        "detail": "email.mime.text",
+        "documentation": {}
+    },
+    {
+        "label": "openai",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "openai",
+        "description": "openai",
+        "detail": "openai",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "CORSMiddleware",
+        "importPath": "fastapi.middleware.cors",
+        "description": "fastapi.middleware.cors",
+        "isExtraImport": true,
+        "detail": "fastapi.middleware.cors",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "defaultdict",
+        "importPath": "collections",
+        "description": "collections",
+        "isExtraImport": true,
+        "detail": "collections",
+        "documentation": {}
+    },
+    {
+        "label": "streamlit",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "streamlit",
+        "description": "streamlit",
+        "detail": "streamlit",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "save_message",
+        "kind": 2,
+        "importPath": "backend.crud",
+        "description": "backend.crud",
+        "peekOfCode": "def save_message(data: ChatInput):\n    db = database.SessionLocal()\n    if not data.timestamp:\n        data.timestamp = datetime.now()\n    msg = database.Chat(\n        name=data.name,\n        email=data.email,\n        message=data.message,\n        timestamp=data.timestamp\n    )",
+        "detail": "backend.crud",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_chat",
+        "kind": 2,
+        "importPath": "backend.crud",
+        "description": "backend.crud",
+        "peekOfCode": "def fetch_chat():\n    db = database.SessionLocal()\n    return db.query(database.Chat).all()",
+        "detail": "backend.crud",
+        "documentation": {}
+    },
+    {
+        "label": "Chat",
+        "kind": 6,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "class Chat(Base):\n    __tablename__ = \"chat\"\n    id = Column(Integer, primary_key=True)\n    name = Column(String)\n    email = Column(String)\n    message = Column(String)\n    timestamp = Column(DateTime)\nclass Meeting(Base):\n    __tablename__ = \"meeting\"\n    id = Column(Integer, primary_key=True)",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "Meeting",
+        "kind": 6,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "class Meeting(Base):\n    __tablename__ = \"meeting\"\n    id = Column(Integer, primary_key=True)\n    title = Column(String)\n    date = Column(String)\n    time = Column(String)\n    participants = Column(String)\nBase.metadata.create_all(bind=engine)",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "SQLALCHEMY_DATABASE_URL",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "SQLALCHEMY_DATABASE_URL = \"sqlite:///./chat.db\"\nengine = create_engine(SQLALCHEMY_DATABASE_URL)\nSessionLocal = sessionmaker(bind=engine)\nBase = declarative_base()\nclass Chat(Base):\n    __tablename__ = \"chat\"\n    id = Column(Integer, primary_key=True)\n    name = Column(String)\n    email = Column(String)\n    message = Column(String)",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "engine",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "engine = create_engine(SQLALCHEMY_DATABASE_URL)\nSessionLocal = sessionmaker(bind=engine)\nBase = declarative_base()\nclass Chat(Base):\n    __tablename__ = \"chat\"\n    id = Column(Integer, primary_key=True)\n    name = Column(String)\n    email = Column(String)\n    message = Column(String)\n    timestamp = Column(DateTime)",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "SessionLocal",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "SessionLocal = sessionmaker(bind=engine)\nBase = declarative_base()\nclass Chat(Base):\n    __tablename__ = \"chat\"\n    id = Column(Integer, primary_key=True)\n    name = Column(String)\n    email = Column(String)\n    message = Column(String)\n    timestamp = Column(DateTime)\nclass Meeting(Base):",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "Base",
+        "kind": 5,
+        "importPath": "backend.database",
+        "description": "backend.database",
+        "peekOfCode": "Base = declarative_base()\nclass Chat(Base):\n    __tablename__ = \"chat\"\n    id = Column(Integer, primary_key=True)\n    name = Column(String)\n    email = Column(String)\n    message = Column(String)\n    timestamp = Column(DateTime)\nclass Meeting(Base):\n    __tablename__ = \"meeting\"",
+        "detail": "backend.database",
+        "documentation": {}
+    },
+    {
+        "label": "send_confirmation_emails",
+        "kind": 2,
+        "importPath": "backend.emailer",
+        "description": "backend.emailer",
+        "peekOfCode": "def send_confirmation_emails(meeting):\n    sender_email = \"gaurangitripathi2004@gmail.com\"\n    password = \"zibk qitm vinw khxz\"\n    subject = f\"Meeting Scheduled: {meeting['title']}\"\n    body = f\"\"\"\n    Hi Team,\n    Meeting has been scheduled:\n    Date: {meeting['date']}\n    Time: {meeting['time']}\n    Participants: {meeting['participants']}",
+        "detail": "backend.emailer",
+        "documentation": {}
+    },
+    {
+        "label": "ask_followup",
+        "kind": 2,
+        "importPath": "backend.llm_agent",
+        "description": "backend.llm_agent",
+        "peekOfCode": "def ask_followup(message: str) -> str:\n    prompt = f'''\nYou are a helpful assistant helping to schedule a meeting. \nA user wrote: \"{message}\"\nIf their availability is unclear, generate a polite follow-up question asking for a specific time or day.\nRespond only with the follow-up question.\n'''\n    try:\n        response = openai.ChatCompletion.create(\n            model=\"gpt-3.5-turbo\",",
+        "detail": "backend.llm_agent",
+        "documentation": {}
+    },
+    {
+        "label": "openai.api_key",
+        "kind": 5,
+        "importPath": "backend.llm_agent",
+        "description": "backend.llm_agent",
+        "peekOfCode": "openai.api_key = os.getenv(\"OPENAI_API_KEY\")\ndef ask_followup(message: str) -> str:\n    prompt = f'''\nYou are a helpful assistant helping to schedule a meeting. \nA user wrote: \"{message}\"\nIf their availability is unclear, generate a polite follow-up question asking for a specific time or day.\nRespond only with the follow-up question.\n'''\n    try:\n        response = openai.ChatCompletion.create(",
+        "detail": "backend.llm_agent",
+        "documentation": {}
+    },
+    {
+        "label": "root",
+        "kind": 2,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "def root():\n    return {\"message\": \"PropVivo AI/ML Intern API\"}\n@app.post(\"/post_message\")\ndef post_message(data: crud.ChatInput):\n    return crud.save_message(data)\n@app.get(\"/get_chat\", response_model=List[crud.ChatInput])\ndef get_chat():\n    return crud.fetch_chat()\n@app.post(\"/schedule_meeting\")\ndef schedule_meeting():",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "post_message",
+        "kind": 2,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "def post_message(data: crud.ChatInput):\n    return crud.save_message(data)\n@app.get(\"/get_chat\", response_model=List[crud.ChatInput])\ndef get_chat():\n    return crud.fetch_chat()\n@app.post(\"/schedule_meeting\")\ndef schedule_meeting():\n    result = scheduler_agent.schedule_from_chat()\n    if result['success']:\n        emailer.send_confirmation_emails(result['meeting'])",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "get_chat",
+        "kind": 2,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "def get_chat():\n    return crud.fetch_chat()\n@app.post(\"/schedule_meeting\")\ndef schedule_meeting():\n    result = scheduler_agent.schedule_from_chat()\n    if result['success']:\n        emailer.send_confirmation_emails(result['meeting'])\n    return result",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "schedule_meeting",
+        "kind": 2,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "def schedule_meeting():\n    result = scheduler_agent.schedule_from_chat()\n    if result['success']:\n        emailer.send_confirmation_emails(result['meeting'])\n    return result",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "backend.main",
+        "description": "backend.main",
+        "peekOfCode": "app = FastAPI()\napp.add_middleware(\n    CORSMiddleware,\n    allow_origins=[\"*\"],\n    allow_methods=[\"*\"],\n    allow_headers=[\"*\"]\n)\n@app.get(\"/\")\ndef root():\n    return {\"message\": \"PropVivo AI/ML Intern API\"}",
+        "detail": "backend.main",
+        "documentation": {}
+    },
+    {
+        "label": "ChatInput",
+        "kind": 6,
+        "importPath": "backend.models",
+        "description": "backend.models",
+        "peekOfCode": "class ChatInput(BaseModel):\n    name: str\n    email: str\n    message: str\n    timestamp: datetime = None\n    class Config:\n        orm_mode = True\nclass MeetingDetails(BaseModel):\n    title: str\n    date: str",
+        "detail": "backend.models",
+        "documentation": {}
+    },
+    {
+        "label": "MeetingDetails",
+        "kind": 6,
+        "importPath": "backend.models",
+        "description": "backend.models",
+        "peekOfCode": "class MeetingDetails(BaseModel):\n    title: str\n    date: str\n    time: str\n    participants: List[str]",
+        "detail": "backend.models",
+        "documentation": {}
+    },
+    {
+        "label": "extract_availability",
+        "kind": 2,
+        "importPath": "backend.scheduler_agent",
+        "description": "backend.scheduler_agent",
+        "peekOfCode": "def extract_availability(message):\n    match = re.search(r\"(\\d{1,2}(am|pm))\", message.lower())\n    if match:\n        return match.group(1)\n    return None\ndef schedule_from_chat():\n    db = database.SessionLocal()\n    messages = db.query(database.Chat).all()\n    user_availability = defaultdict(list)\n    unclear_responses = []",
+        "detail": "backend.scheduler_agent",
+        "documentation": {}
+    },
+    {
+        "label": "schedule_from_chat",
+        "kind": 2,
+        "importPath": "backend.scheduler_agent",
+        "description": "backend.scheduler_agent",
+        "peekOfCode": "def schedule_from_chat():\n    db = database.SessionLocal()\n    messages = db.query(database.Chat).all()\n    user_availability = defaultdict(list)\n    unclear_responses = []\n    for msg in messages:\n        time = extract_availability(msg.message)\n        if time:\n            user_availability[time].append(msg.email)\n        else:",
+        "detail": "backend.scheduler_agent",
+        "documentation": {}
+    },
+    {
+        "label": "BACKEND_URL",
+        "kind": 5,
+        "importPath": "frontend.app",
+        "description": "frontend.app",
+        "peekOfCode": "BACKEND_URL = \"http://0.0.0.0:10000\"\nst.title(\"🧠 PropVivo Group Chat Scheduler\")\n# --- User Input Section ---\nname = st.text_input(\"Name\")\nemail = st.text_input(\"Email\")\nmessage = st.text_area(\"Message\")\n# --- Send Message Section ---\nif st.button(\"Send Message\"):\n    if name and email and message:\n        try:",
+        "detail": "frontend.app",
+        "documentation": {}
+    },
+    {
+        "label": "name",
+        "kind": 5,
+        "importPath": "frontend.app",
+        "description": "frontend.app",
+        "peekOfCode": "name = st.text_input(\"Name\")\nemail = st.text_input(\"Email\")\nmessage = st.text_area(\"Message\")\n# --- Send Message Section ---\nif st.button(\"Send Message\"):\n    if name and email and message:\n        try:\n            res = requests.post(f\"{BACKEND_URL}/post_message\", json={\n                \"name\": name,\n                \"email\": email,",
+        "detail": "frontend.app",
+        "documentation": {}
+    },
+    {
+        "label": "email",
+        "kind": 5,
+        "importPath": "frontend.app",
+        "description": "frontend.app",
+        "peekOfCode": "email = st.text_input(\"Email\")\nmessage = st.text_area(\"Message\")\n# --- Send Message Section ---\nif st.button(\"Send Message\"):\n    if name and email and message:\n        try:\n            res = requests.post(f\"{BACKEND_URL}/post_message\", json={\n                \"name\": name,\n                \"email\": email,\n                \"message\": message,",
+        "detail": "frontend.app",
+        "documentation": {}
+    },
+    {
+        "label": "message",
+        "kind": 5,
+        "importPath": "frontend.app",
+        "description": "frontend.app",
+        "peekOfCode": "message = st.text_area(\"Message\")\n# --- Send Message Section ---\nif st.button(\"Send Message\"):\n    if name and email and message:\n        try:\n            res = requests.post(f\"{BACKEND_URL}/post_message\", json={\n                \"name\": name,\n                \"email\": email,\n                \"message\": message,\n                \"timestamp\": str(datetime.datetime.now())",
+        "detail": "frontend.app",
+        "documentation": {}
+    }
+]
